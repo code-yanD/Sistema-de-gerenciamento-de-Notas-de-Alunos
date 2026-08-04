@@ -1,6 +1,6 @@
-## Gerenciador de Notas de Alunos
+# Gerenciador de Notas de Alunos
 
-Sistema desenvolvido em **Python** para cadastro de alunos, lançamento de notas e geração de um resumo da turma.
+Sistema desenvolvido em **Python** para cadastro de alunos, lançamento de notas, cálculo automático da média e exibição de um resumo da turma.
 
 Este projeto foi desenvolvido como **avaliação do 1º período** da graduação em **Análise e Desenvolvimento de Sistemas**, com o objetivo de praticar os fundamentos da linguagem Python e da lógica de programação.
 
